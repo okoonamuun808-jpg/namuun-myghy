@@ -1,0 +1,12 @@
+name = "namuun-studio-qpay"
+main = "qpay-worker.mjs"
+compatibility_date = "2026-12-10"
+
+[vars]
+QPAY_BASE_URL = "https://sandbox-quickqr.qpay.mn"
+QPAY_INVOICE_CODE = "NAMUUNSTUDIO_INVOICE"
+QPAY_SITE_ORIGIN = "https://okoonamuun808-jpg.github.io"
+
+[[kv_namespaces]]
+binding = "ORDERS"
+id = "REPLACE_WITH_ORDERS_KV_NAMESPACE_ID"
